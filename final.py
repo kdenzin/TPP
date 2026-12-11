@@ -4,7 +4,6 @@ import numpy as np
 import streamlit as st
 import altair as alt
 from altair.datasets import data
-import matplotlib.pyplot as plt
 from geopy.distance import geodesic
 from sklearn.linear_model import LinearRegression
 from sklearn.decomposition import PCA
