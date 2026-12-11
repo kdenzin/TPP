@@ -9,7 +9,7 @@ AI Disclosure: No AI was directly used in the creation or work of this project.
 Files
 
     requirements.txt = start here, explains reproducibility
-    midterm.py = streamlit code and user facing visualizations
+    final.py = streamlit code and user facing visualizations
     Final.ipynb = jupyter notebook for cleaning data and reproducing results.
     placements.xlxs = compiled deidentified placement data from internal documents
     addresses.xlxs = school building addresses and lats/longs, from NCES
