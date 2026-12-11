@@ -3,11 +3,15 @@ import pandas as pd
 import numpy as np
 import streamlit as st
 import altair as alt
+from altair.datasets import data
+import matplotlib.pyplot as plt
 from geopy.distance import geodesic
 from sklearn.linear_model import LinearRegression
 from sklearn.decomposition import PCA
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import mean_squared_error
 
 
 # set title
