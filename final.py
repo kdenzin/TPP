@@ -4,9 +4,9 @@ import numpy as np
 import streamlit as st
 import altair as alt
 from altair.datasets import data
+from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 from sklearn.cluster import KMeans
-from sklearn.preprocessing import StandardScaler
 
 
 # set title
